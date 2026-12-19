@@ -1,0 +1,2 @@
+Place ici NexusDeck-Setup.exe si tu héberges le dossier web/ sur un site (ex. GitHub Pages),
+pour que le bouton « Télécharger pour Windows » fonctionne.
